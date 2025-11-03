@@ -1,0 +1,73 @@
+# Python cache, bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# IDE / editor
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*~ 
+Thumbs.db
+.DS_Store
+
+# Logs and runtime files
+*.log
+logs/
+instance/
+*.pid
+*.sock
+
+# Databases
+*.sqlite3
+*.db
+*.sqlite
+
+# Secrets / env
+.env.local
+.env.*.local
+secrets/
+*.pem
+*.key
+
+# Model weights, checkpoints, results, uploads (large / generated files)
+*.pth
+*.ckpt
+weights/
+checkpoints/
+results/
+uploads/
+results/**
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+.cache/
+
+# Misc
+coverage/
+htmlcov/
+*.bak
+*.orig
